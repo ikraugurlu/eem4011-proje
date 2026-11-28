@@ -1,5 +1,5 @@
-yontem,metrik,deger,std_ddof1,ga95_alt,ga95_ust,test_kayitlari,kisi_sayisi,deneme_sayisi,not
-baseline (ham C3/C4; 8-13 Hz; 0.5-4.0 s; LI>0 ise sol),kisi_basi_dogruluk,0.542,0.056,0.519,0.566,S001-S020 R04/R08/R12,20,900,bootstrap kisiler uzerinden 2000 tekrar tohum 0
-laplacian (C3/C4 eksi 4 komsu; sonuc gorulmeden once secildi),kisi_basi_dogruluk,0.524,0.106,,,S001-S020 R04/R08/R12,20,900,baseline'a gore fark -0.018 +- 0.109; 7 kisi artti 1 ayni 12 azaldi
-baseline (sinama grubu),kisi_basi_dogruluk,0.549,0.053,,,S011-S020 R04/R08/R12,10,450,
-en iyi ayar (yalniz S001-S010'da secildi: 8-13 Hz; 1.0-4.0 s; laplacian),kisi_basi_dogruluk,0.478,0.045,,,S011-S020 R04/R08/R12,10,450,baseline'a gore fark -0.071; esli bootstrap %95 GA [-0.118; -0.022]
+yontem,metrik,deger,std_ddof1,ga95_alt,ga95_ust,test_kayitlari,kisi_sayisi,deneme_sayisi,fark_baseline,fark_ga95_alt,fark_ga95_ust
+"baseline (ham C3/C4, 8-13 Hz, 0.5-4.0 s)",kisi_basi_dogruluk,0.542,0.056,0.519,0.566,S001-S020,20,900,,,
+laplacian (onceden secildi),kisi_basi_dogruluk,0.524,0.106,0.486,0.574,S001-S020,20,900,-0.018,-0.062,0.031
+baseline (sinama grubu),kisi_basi_dogruluk,0.549,0.053,0.52,0.582,S011-S020,10,450,,,
+en iyi ayar S001-S010da secildi: 8-13 Hz | 1.0-4.0 s | laplacian,kisi_basi_dogruluk,0.478,0.045,0.453,0.504,S011-S020,10,450,-0.071,-0.118,-0.022
