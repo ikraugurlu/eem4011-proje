@@ -22,6 +22,11 @@ Bu projede, sabit 0 eşikli ve kişiye özgü parametresi olmayan basit bir kura
 2. https://colab.research.google.com adresinde **Dosya → Not defteri yükle** ile dosyayı aç.
 3. Hücreleri yukarıdan aşağıya sırayla çalıştır. İlk hücre Google Drive'ı bağlar ve 60 dosyayı `MyDrive/eegmmidb` klasörüne indirir.
 4. Gerekenler: Google hesabı ve Drive'da yaklaşık 160 MB boş yer. Kurulan ek paket: `pyedflib`.
+5. Sonuçları üreten hücreler, sırayla: 1. hücre (Drive ve indirme) → baseline hücresi → bootstrap hücresi → Laplacian hücresi (`KOMSU = ...`) → geliştirme/sınama taraması (`GELISTIRME = ...`) → kişi başı doğruluk şekli.
+
+## Sonuç dosyası
+
+- `sonuclar.csv`: baseline ile ilk karşılaştırmanın tablosu (yöntem, metrik, değer, std, %95 GA, test kayıtları, kişi ve deneme sayısı). Değerler defterdeki hücre çıktılarından alındı; aynı test kayıtlarında ve aynı metrikle (kişi başı doğruluk) karşılaştırılır.
 
 ## Ana sonuç
 
